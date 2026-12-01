@@ -222,17 +222,21 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Private local knowledge and secrets
+# Personal knowledge, backups, local test artifacts and credentials
 knowledge.json
 private/
-.env.*
-
-# Local knowledge database and sidecars
 *.sqlite
-*.sqlite3
 *.sqlite-wal
 *.sqlite-shm
-*.sqlite3-wal
-*.sqlite3-shm
-*.sqlite3-journal
 *.sqlite-journal
+data/
+*.sqlite3*
+*.db
+*.db-wal
+*.db-shm
+.env.*
+!.env.example
+open-second-brain-backup*.json
+node_modules/
+test-results/
+.DS_Store

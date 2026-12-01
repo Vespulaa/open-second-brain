@@ -1,0 +1,53 @@
+{
+  "format": "open-second-brain",
+  "version": 1,
+  "notes": [
+    {
+      "id": "example-connected-thinking",
+      "title": "Die Kunst, Gedanken zu verbinden",
+      "content": "Beispielnotiz\n\nEine Idee wird interessanter, wenn sie auf eine andere trifft. Statt Informationen nur in Ordnern abzulegen, kann ich nach gemeinsamen Themen fragen.\n\nWelche Verbindung sehe ich zwischen meinem letzten Buch, einem Gespräch und einem aktuellen Projekt?\n\nExperiment: Jede neue Notiz erhält ein bis drei Themen. Einmal pro Woche schaue ich mir die Verbindungen im Graphen an und ergänze meine eigenen Schlussfolgerungen.",
+      "tags": ["wissen", "kreativität"],
+      "source": ""
+    },
+    {
+      "id": "example-learning",
+      "title": "Lernen beginnt mit einer guten Frage",
+      "content": "Beispielnotiz\n\nWas will ich am Ende erklären oder anwenden können? Diese Frage macht ein großes Thema greifbar.\n\nMein Lernprozess:\n1. Eine konkrete Frage formulieren.\n2. Einen kurzen Text dazu lesen.\n3. Die Antwort ohne Vorlage aufschreiben.\n4. Lücken markieren und gezielt nacharbeiten.\n\nOffene Frage: Welche Wiederholungsabstände funktionieren für mich? Dazu möchte ich eine verlässliche Quelle suchen.",
+      "tags": ["lernen", "wissen"],
+      "source": ""
+    },
+    {
+      "id": "example-music",
+      "title": "Eine Geschichte in zwölf Tracks",
+      "content": "Beispielnotiz\n\nIdee für ein DJ-Set: nicht nur passende Tempi sammeln, sondern einen Spannungsbogen gestalten. Ein ruhiger Einstieg, ein klarer Aufbau und am Ende Platz zum Durchatmen.\n\nFür jeden Track notiere ich die gewünschte Funktion: ankommen, Spannung aufbauen, Höhepunkt oder Ausklang.\n\nNächster Versuch: Zwölf Tracks auswählen, Übergänge üben, das Set aufnehmen und anschließend mit frischen Ohren anhören.",
+      "tags": ["musik", "kreativität"],
+      "source": ""
+    },
+    {
+      "id": "example-practice",
+      "title": "Kleine Experimente, klare Erkenntnisse",
+      "content": "Beispielnotiz\n\nEine Vermutung ist ein guter Ausgangspunkt für ein Experiment. Sie ist noch kein Ergebnis.\n\nFür den nächsten Übungsabend ändere ich nur eine Sache: Ich bereite die Übergänge vor, bevor ich die Aufnahme starte. Danach notiere ich, was leichter wurde und was noch nicht funktioniert.\n\nDabei unterscheiden: Was habe ich tatsächlich beobachtet? Was ist meine Interpretation? Was müsste ich noch prüfen?",
+      "tags": ["lernen", "musik"],
+      "source": ""
+    },
+    {
+      "id": "example-weekly-review",
+      "title": "Zehn Minuten für den Wochenrückblick",
+      "content": "Beispielnotiz\n\nFreitags kurz innehalten: Welche drei Gedanken aus dieser Woche sind es wert, weiterzuverfolgen?\n\nIch öffne meine letzten Notizen, ergänze passende Themen und wähle einen nächsten Schritt. Was ich gerade nicht brauche, kommt ins Archiv und bleibt erhalten.\n\nZum Schluss exportiere ich ein Backup meiner Sammlung.",
+      "tags": ["wissen", "lernen"],
+      "source": ""
+    }
+  ],
+  "paths": [
+    {
+      "id": "example-learning-path",
+      "title": "Mein Wissen in Bewegung bringen",
+      "steps": [
+        {"title": "Einen eigenen Gedanken als Notiz festhalten", "done": false},
+        {"title": "Zwei Notizen mit einem gemeinsamen Thema verbinden", "done": false},
+        {"title": "Einen Textauszug erstellen und die offene Frage beantworten", "done": false},
+        {"title": "Ein Backup der Sammlung exportieren", "done": false}
+      ]
+    }
+  ]
+}
