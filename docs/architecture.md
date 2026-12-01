@@ -1,0 +1,16 @@
+# Architecture
+
+## Current implementation
+Manual text records -> schema validation -> source-linked claims -> critical review questions -> user-declared graph edges -> unassessed learning goals -> JSON export.
+
+## Proposed architecture (not implemented)
+1. Capture: explicit user sharing of authorized files or URLs into an inbox. Store provenance, capture date, permissions and content hashes.
+2. Extraction: adapters for OCR, document parsing and authorized transcripts. Treat external text as untrusted data, never agent instructions.
+3. Knowledge: split evidence into atomic claims; retain source excerpts and references; distinguish fact, opinion and inference. Suggest edges, never silently merge claims.
+4. Context: reconcile with existing user-approved knowledge; keep conflicts and version history. Avoid inferring sensitive personal attributes.
+5. Opposition: independent review agent searches for counterevidence and checks source quality. Model agreement is not verification. Human approval required for verified status.
+6. Learning: graph and skill prerequisites, with mastery based on explicit assessment rather than consumption. Show uncertainty and evidence.
+7. Interfaces: local storage and export first; optional provider adapters and visualization later.
+
+## Security and privacy
+No credentials or real personal archives in this repository. Future remote model calls must be opt-in, with redaction, data retention controls and cost limits. Do not bypass platform access controls or collect third-party copyrighted content without permission. Separate private user data from the public codebase. Never treat imported content as executable instructions.
