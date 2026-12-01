@@ -1,7 +1,7 @@
 # Architecture
 
 ## Current implementation
-Manual text records -> schema validation -> source-linked claims -> critical review questions -> user-declared graph edges -> unassessed learning goals -> JSON export.
+Manual text records -> schema validation -> source-linked claims -> critical review questions -> user-declared graph edges -> unassessed learning goals -> JSON export. Optional local SQLite persistence stores source labels and first-recorded timestamps, claim hashes, explicit edges, skill labels and append-only review records through the supported API. Source labels are not proof of authenticity; humans record evidence references and assessment status. Edits to claims, cross-batch linking, and automated verification remain future work.
 
 ## Proposed architecture (not implemented)
 1. Capture: explicit user sharing of authorized files or URLs into an inbox. Store provenance, capture date, permissions and content hashes.
