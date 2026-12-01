@@ -1,0 +1,4 @@
+[
+  {"id":"a","source":"Synthetic example A (not evidence)","claim":"Retrieval practice may improve retention.","tags":["learning"],"related":["b"],"skill":"Evaluate learning techniques"},
+  {"id":"b","source":"Synthetic example B (not evidence)","claim":"The effect may depend on the task and feedback.","tags":["learning","uncertainty"],"skill":"Evaluate learning techniques"}
+]
