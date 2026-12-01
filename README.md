@@ -2,7 +2,19 @@
 
 A local-first, open-source prototype for turning fragmented information into traceable knowledge and learning goals. The long-term vision is a provider-neutral pipeline for extracting knowledge from screenshots, documents, links and videos, with an independent critical review stage.
 
-**Status:** early prototype, not a production application. No adoption, download or community-impact metrics are claimed. This version processes manually supplied text only; it does not call AI services, fetch URLs or transcribe media.
+**Status:** early prototype, not a production application. No adoption, download or community-impact metrics are claimed. This version processes manually supplied text and captures authorized local media and URL references. It does not call AI services, fetch URLs, perform OCR or transcribe media.
+
+## Universal inbox (phase 3, initial capture layer)
+
+```sh
+python inbox.py add --file /path/to/authorized.txt --authorized
+python inbox.py add --url https://example.org/item --authorized
+python inbox.py list
+python inbox.py text ITEM_ID
+python inbox.py remove ITEM_ID
+```
+
+Files are copied into the private local SQLite database, with a 20 MiB per-file limit, timestamps, content-based deduplication and a user permission attestation. UTF-8 text, Markdown and existing subtitle files are readable directly; images, PDF, audio and video are queued for future extraction. File classification uses extensions, not content validation. HTTP(S) links are stored as references only; no requests are made. Capture does not generate verified claims. URLs and extracted text can themselves contain sensitive data. Do not share real outputs. Removing an inbox item is a logical deletion, not guaranteed secure erasure of SQLite pages or backups. The existing `store.py export` exports knowledge records, not inbox payloads.
 
 ## Local knowledge database (phase 2)
 
