@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private local knowledge and secrets
+knowledge.json
+private/
+.env.*
