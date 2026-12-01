@@ -226,3 +226,13 @@ __marimo__/
 knowledge.json
 private/
 .env.*
+
+# Local knowledge database and sidecars
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.sqlite-journal
