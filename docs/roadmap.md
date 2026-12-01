@@ -2,7 +2,8 @@
 
 - [x] Define project scope and starter architecture.
 - [x] Implement deterministic text-only prototype and basic tests.
-- [ ] Add persistent local storage, provenance metadata and human review workflow.
+- [x] Add persistent local storage, basic provenance metadata and human review workflow.
+- [ ] Add claim revision history, cross-batch linking and stronger source identity metadata.
 - [ ] Add explicit consent and authorized file ingestion adapters.
 - [ ] Add provider-neutral extraction and opposition agent interfaces, test on synthetic fixtures.
 - [ ] Implement graph visualization and skill prerequisites.
