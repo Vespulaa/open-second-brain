@@ -5,6 +5,21 @@ Manual text records -> schema validation -> source-linked claims -> critical rev
 
 The offline inbox now stores explicitly authorized files (up to 20 MiB) and URL references with capture metadata and content hashes. Plain UTF-8 text and existing subtitles can be read; media is pending extraction. URL references are never fetched. Captured material is not automatically converted to knowledge claims.
 
+## Local web workspace
+
+`app.py` provides a German browser interface backed by `workspace.py` and a separate
+`data/brain.sqlite3` database. It supports editable notes, topic-based graph navigation,
+learning checklists, archive/restore, plain-text ingestion, and versioned JSON backups.
+The CLI's claim schema, human review status, and database are unchanged. The two stores
+are not synchronized and their backups are not interchangeable. This avoids an implicit
+migration or loss of the CLI's provenance and review records while the web UI is evaluated.
+
+An optional OpenAI adapter runs two sequential structured calls (analyst and critic).
+Each use requires explicit consent after an editable redaction preview. Only those preview
+fields leave the device. Requests disable response storage; provider retention policies
+still apply. Input, output, concurrency, and time limits bound work, but are not a monetary
+budget. Model output never sets a human verification status. No retrieval or tools are used.
+
 ## Proposed architecture (remaining work)
 1. Capture: extend the existing offline inbox with mobile sharing, format validation, extraction jobs and large-file support.
 2. Extraction: adapters for OCR, document parsing and authorized transcripts. Treat external text as untrusted data, never agent instructions.
